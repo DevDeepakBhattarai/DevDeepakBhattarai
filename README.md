@@ -4,8 +4,8 @@
 
 * 🤖  Building AI-powered marketplaces
 * 🌍  Based in Kathmandu, Nepal 🇳🇵
-* 🧑‍💻  "Best way of learning is Reverse Engineering" and "Saying no to AI"
-* 
+* 🧑‍💻  "Best way of learning is Reverse Engineering and saying no to AI"
+
 
 ### Tech I'm passionate about
 <p align="left">
